@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Database-Monitoring-Diagnostics/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Database-Monitoring-Diagnostics?style=social" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Database-Monitoring-Diagnostics/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Database-Monitoring-Diagnostics?style=social" alt="GitHub_Stars" /></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
@@ -58,7 +58,7 @@ The global database monitoring software market is valued at roughly **$2.8B–$3
 
 ## 🛠️ Open-Source GitHub Projects
 
-All open-source projects below are sorted by GitHub star count (descending):
+All open-source projects below are sorted by GitHub Stars_Count (descending):
 
 - **[Netdata (`netdata/netdata`)](https://github.com/netdata/netdata)** [![GitHub Repo stars](https://img.shields.io/github/stars/netdata/netdata?style=social&color=white)](https://github.com/netdata/netdata/stargazers)  
   Real-time, zero-configuration open-source monitoring agent collecting per-second high-resolution metrics and automated anomaly alerts for PostgreSQL, MySQL, MongoDB, Redis, Cassandra, and ClickHouse.
